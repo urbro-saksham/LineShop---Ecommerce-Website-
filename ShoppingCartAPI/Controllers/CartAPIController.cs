@@ -39,7 +39,7 @@ namespace ShoppingCartAPI.Controllers
             var options = new JsonSerializerOptions
             {
                 ReferenceHandler = System.Text.Json.Serialization.ReferenceHandler.Preserve,
-                WriteIndented = true // Optional, for readable output
+                WriteIndented = true // Optional, only for readable output
             };
 
             var response = await _shoppingCartRepository.GetShoppingCart(userId);
